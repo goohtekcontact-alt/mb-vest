@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 
 const HERO_SLIDES = [
@@ -26,6 +26,26 @@ const HERO_SLIDES = [
 
 export const HeroBanner: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  // Enforce autoplay on mobile (iOS Safari & Chrome Mobile require programmatic muted play)
+  useEffect(() => {
+    const video = videoRef.current;
+    if (video) {
+      video.defaultMuted = true;
+      video.muted = true;
+      video.playsInline = true;
+      video.setAttribute("playsinline", "true");
+      video.setAttribute("webkit-playsinline", "true");
+
+      const playPromise = video.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          // Autoplay policy prevented playback (e.g. Low Power Mode)
+        });
+      }
+    }
+  }, []);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -43,6 +63,8 @@ export const HeroBanner: React.FC = () => {
       <div className="block sm:hidden relative w-full aspect-[9/16] min-h-[500px] max-h-[85vh] overflow-hidden">
         <Link href="/collections/vest-may-do" className="block w-full h-full relative">
           <video
+            ref={videoRef}
+            src="/videos/video_background_hero_mobile.mp4"
             autoPlay
             loop
             muted
