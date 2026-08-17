@@ -17,7 +17,7 @@ export default function HomePage() {
       {/* 3. Visual Category Collections Grid */}
       <CategoryGrid />
 
-      {/* 4. Best Seller & Featured Products Showcase with Tabs */}
+      {/* 4. Best Seller & Featured Products Showcase */}
       <ProductShowcase />
 
       {/* 5. Craftsmanship & Editorial Lookbook Section */}

@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { MOCK_PRODUCTS } from "../../data/mockData";
 import { ProductCard, Button } from "../ui";
 
-const TABS = ["TẤT CẢ", "VEST MAY ĐO", "SUIT CƯỚI", "ÁO SƠ MI", "QUẦN ÂU", "PHỤ KIỆN"];
+const TABS = ["TẤT CẢ", "VEST MAY ĐO", "SUIT CƯỚI"];
 
 export const ProductShowcase: React.FC = () => {
   const [activeTab, setActiveTab] = useState("TẤT CẢ");
@@ -19,9 +19,6 @@ export const ProductShowcase: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
-          <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-stone-500">
-            BEST SELLER & BESPOKE TAILORING
-          </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-stone-900 font-heading">
             SẢN PHẨM MAY ĐO NỔI BẬT
           </h2>
@@ -36,7 +33,7 @@ export const ProductShowcase: React.FC = () => {
             <button
               key={tab}
               onClick={() => setActiveTab(tab)}
-              className={`text-xs uppercase tracking-[0.18em] font-bold px-4 py-2 transition-all border ${
+              className={`text-xs uppercase tracking-[0.18em] font-medium px-4 py-2 transition-all border ${
                 activeTab === tab
                   ? "bg-stone-950 text-white border-stone-950 shadow-xs"
                   : "bg-transparent text-stone-600 border-transparent hover:border-stone-300 hover:text-black"
@@ -59,9 +56,9 @@ export const ProductShowcase: React.FC = () => {
           <Button
             variant="outline"
             size="md"
-            href="/collections/all"
+            href="/collections/vest-may-do"
           >
-            XEM TẤT CẢ SẢN PHẨM ({MOCK_PRODUCTS.length}+)
+            XEM TẤT CẢ MẪU SUIT MAY ĐO
           </Button>
         </div>
       </div>
