@@ -42,13 +42,50 @@ export const EditorialSection: React.FC = () => {
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.08em] leading-snug font-heading">
               SỰ LỊCH LÃM & CHUẨN XÁC TỪNG ĐƯỜNG NÉT
             </h2>
-            <div className="w-12 h-0.5 bg-amber-400" />
 
             <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
               Tại <strong>Nhà may MB VEST</strong>, mỗi bộ suit không chỉ đơn thuần là trang phục, mà là biểu tượng của sự tự tin, phong thái và đẳng cấp quý ông.
             </p>
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
-              Từ việc lựa chọn các dòng vải Wool Ý, Cashmere cao cấp nhập khẩu đến việc dựng phom chuẩn theo vóc dáng riêng biệt của từng khách hàng, <strong>Mr. Bình</strong> và đội ngũ MB VEST cam kết mang lại sự vừa vặn hoàn hảo nhất.
+              MB VEST lựa chọn <strong className="text-stone-200">Linen và Linen pha cao cấp</strong> làm chất liệu chủ đạo. Mỗi tỷ lệ phối sợi mang lại độ thoáng, độ đứng phom và sắc thái bề mặt khác nhau, phù hợp từng nhu cầu sử dụng.
+            </p>
+
+            <div className="space-y-4 py-1">
+              <h3 className="text-sm font-semibold text-white">
+                Linen nào phù hợp để may vest?
+              </h3>
+              <ul className="space-y-3.5 text-xs text-stone-300 sm:text-sm">
+              {[
+                {
+                  name: "100% Linen",
+                  detail: "mát, thoáng và nhẹ, lên dáng tự nhiên; nét đặc trưng là dễ tạo nếp nhăn khi mặc.",
+                },
+                {
+                  name: "Linen + Wool",
+                  detail: "đứng phom, sang hơn và ít nhăn hơn Linen thuần; phù hợp vest may đo lịch sự.",
+                },
+                {
+                  name: "Linen + Silk",
+                  detail: "bề mặt mềm, có độ bóng nhẹ và cảm giác cao cấp; cần kỹ thuật xử lý cẩn thận khi may.",
+                },
+                {
+                  name: "Linen + Cotton",
+                  detail: "mềm và thoải mái, phù hợp vest casual hoặc summer suit.",
+                },
+              ].map((fabric) => (
+                <li key={fabric.name} className="flex items-start gap-2.5 leading-relaxed">
+                  <span aria-hidden="true" className="mt-1.5 h-1 w-1 shrink-0 rotate-45 bg-amber-400" />
+                  <span>
+                    <strong className="font-semibold text-stone-100">{fabric.name}:</strong>{" "}
+                    {fabric.detail}
+                  </span>
+                </li>
+              ))}
+              </ul>
+            </div>
+
+            <p className="text-xs sm:text-sm text-stone-400 leading-relaxed">
+              <strong>Mr. Bình</strong> và đội ngũ MB VEST tư vấn định lượng vải, màu sắc và kiểu dệt phù hợp với nhu cầu sử dụng trước khi dựng phom thủ công theo vóc dáng từng khách hàng.
             </p>
 
             <div className="pt-4 flex flex-col sm:flex-row gap-4">

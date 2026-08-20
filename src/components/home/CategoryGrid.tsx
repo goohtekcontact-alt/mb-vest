@@ -5,44 +5,28 @@ import Link from "next/link";
 
 const CATEGORIES = [
   {
-    title: "VEST NAM MAY ĐO",
-    subtitle: "Bespoke & Sartorial Luxury",
-    image: "/images/image_product.jpg",
-    href: "/collections/vest-may-do",
-    colSpan: "col-span-12 md:col-span-6 lg:col-span-4",
+    title: "ÁO LẺ (JACKET / BLAZER)",
+    subtitle: "GIÁ TỪ 1.800.000 VNĐ",
+    image: "/images/pruducts/ao_le.jpg",
+    href: "/collections/ao-le",
+    colSpan: "col-span-12 md:col-span-4",
     aspect: "aspect-[4/5]",
   },
   {
-    title: "SUIT CƯỚI CHÚ RỂ",
-    subtitle: "Tuxedo & Royal Wedding Suits",
-    image: "/images/image_product_1.jpg",
-    href: "/collections/suit-cuoi",
-    colSpan: "col-span-12 md:col-span-6 lg:col-span-4",
+    title: "BỘ SUIT 2 MẢNH",
+    subtitle: "GIÁ TỪ 2.500.000 VNĐ",
+    image: "/images/pruducts/2_manh.png",
+    href: "/collections/suit-2-manh",
+    colSpan: "col-span-12 md:col-span-4",
     aspect: "aspect-[4/5]",
   },
   {
-    title: "ÁO SƠ MI MAY ĐO",
-    subtitle: "100% Cotton Ai Cập Chống Nhăn",
-    image: "/images/lookbook_1.jpg",
-    href: "/collections/ao-so-mi",
-    colSpan: "col-span-12 md:col-span-6 lg:col-span-4",
+    title: "BỘ SUIT 3 MẢNH",
+    subtitle: "GIÁ TỪ 3.300.000 VNĐ",
+    image: "/images/pruducts/xanh_navy.jpg",
+    href: "/collections/suit-3-manh",
+    colSpan: "col-span-12 md:col-span-4",
     aspect: "aspect-[4/5]",
-  },
-  {
-    title: "QUẦN ÂU NAM SARTORIAL",
-    subtitle: "Cạp Gurkha & Xếp Ly Co Giãn",
-    image: "/images/lookbook_2.jpg",
-    href: "/collections/quan-au",
-    colSpan: "col-span-12 md:col-span-6 lg:col-span-6",
-    aspect: "aspect-[16/9] md:aspect-[16/8]",
-  },
-  {
-    title: "PHỤ KIỆN QUÝ ÔNG",
-    subtitle: "Cà Vạt Lụa, Nơ & Khuy Măng Sét",
-    image: "/images/lookbook_3.jpg",
-    href: "/collections/phu-kien",
-    colSpan: "col-span-12 md:col-span-12 lg:col-span-6",
-    aspect: "aspect-[16/9] md:aspect-[16/8]",
   },
 ];
 
@@ -55,7 +39,6 @@ export const CategoryGrid: React.FC = () => {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-stone-900 font-heading">
             DANH MỤC MAY ĐO MB VEST
           </h2>
-          <div className="w-12 h-0.5 bg-stone-900 mx-auto mt-3" />
         </div>
 
         {/* Grid of Categories */}

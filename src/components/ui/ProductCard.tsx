@@ -44,26 +44,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, className = "
   return (
     <div className={`product-card group flex flex-col justify-between ${className}`}>
       <div>
-        {/* Image Container with Hover Swap */}
+        {/* Product Image */}
         <div className="relative aspect-[3/4] bg-stone-100 overflow-hidden mb-3.5 border border-stone-100">
           <Link href={`/products/${product.id}`} className="block w-full h-full">
-            {/* Main Image */}
             <img
               src={product.image}
               alt={product.name}
-              className={`w-full h-full object-cover transition-all duration-500 ${
-                product.hoverImage ? "group-hover:opacity-0" : "group-hover:scale-105"
-              }`}
+              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
-
-            {/* Hover Secondary Image */}
-            {product.hoverImage && (
-              <img
-                src={product.hoverImage}
-                alt={`${product.name} alternative`}
-                className="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-all duration-500 group-hover:scale-105"
-              />
-            )}
           </Link>
 
           {/* Badge */}
@@ -147,14 +135,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, className = "
       {/* Pricing & Mobile Quick Add Button */}
       <div className="mt-3 pt-2 border-t border-stone-100 flex items-center justify-between">
         <div className="space-x-2">
-          <span className="text-xs sm:text-sm font-extrabold text-stone-950">
-            {product.price.toLocaleString("vi-VN")}₫
+          <span className="text-xs sm:text-sm font-bold text-stone-950 tracking-wider">
+            LIÊN HỆ TƯ VẤN
           </span>
-          {product.originalPrice && (
-            <span className="text-[11px] text-stone-400 line-through">
-              {product.originalPrice.toLocaleString("vi-VN")}₫
-            </span>
-          )}
         </div>
 
         {/* Mobile Quick Add */}

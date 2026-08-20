@@ -135,14 +135,7 @@ export const MobileMenuDrawer: React.FC = () => {
 
           {/* Quick Account / Wishlist Links */}
           <div className="py-4 space-y-3">
-            <Link
-              href="/account"
-              onClick={closeMobileMenu}
-              className="flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-stone-700 hover:text-black"
-            >
-              <IconUser className="w-4 h-4" />
-              <span>Tài khoản của tôi</span>
-            </Link>
+
             <Link
               href="/wishlist"
               onClick={closeMobileMenu}

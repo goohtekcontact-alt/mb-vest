@@ -8,33 +8,34 @@ const LOOKBOOK_ITEMS = [
   {
     id: 1,
     title: "Black Sartorial 3-Piece",
-    subtitle: "Tuxedo & Royal Wedding",
-    image: "/images/lookbook_1.jpg",
-    link: "/collections/suit-cuoi",
-    tag: "SUIT CƯỚI",
+    subtitle: "Professional Business Attire",
+    image: "/images/man_vest/image_1.png",
+    link: "/collections/dich-vu",
+    tag: "DOANH NHÂN",
   },
   {
     id: 2,
     title: "Double-Breasted Chocolate",
-    subtitle: "6-Button Gold Accents",
-    image: "/images/lookbook_2.jpg",
-    link: "/collections/vest-may-do",
-    tag: "DOANH NHÂN",
+    subtitle: "Tuxedo & Royal Wedding",
+    image: "/images/man_vest/image_2.png",
+    link: "/collections/dich-vu",
+    tag: "SUIT CƯỚI",
   },
   {
     id: 3,
-    title: "Royal Blue Italian Wool",
+    title: "Royal Blue Linen–Wool",
     subtitle: "Pleated Patch Pockets",
-    image: "/images/lookbook_3.jpg",
-    link: "/collections/vest-doanh-nhan",
+    image: "/images/man_vest/image_6.jpg",
+    objectPosition: "object-top",
+    link: "/collections/dich-vu",
     tag: "SIGNATURE",
   },
   {
     id: 4,
     title: "Plum Burgundy 3-Piece",
     subtitle: "Wide Curved Peak Lapels",
-    image: "/images/lookbook_4.jpg",
-    link: "/collections/vest-may-do",
+    image: "/images/man_vest/image_2.jpg",
+    link: "/collections/dich-vu",
     tag: "SARTORIAL VIP",
   },
 ];
@@ -51,17 +52,17 @@ export const LookbookCarousel: React.FC = () => {
           <div className="inline-flex flex-col items-center justify-center">
             {/* Title with elegant branding */}
             <div className="flex items-baseline justify-center gap-2 sm:gap-3">
-              <span className="text-2xl sm:text-4xl md:text-5xl font-normal tracking-[0.15em] sm:tracking-[0.2em] uppercase font-heading text-stone-950">
-                MB VEST
+              <span className="text-2xl sm:text-3xl md:text-4xl font-normal tracking-[0.12em] uppercase font-heading text-stone-950">
+                GỢI Ý
               </span>
-              <span className="text-2xl sm:text-4xl md:text-5xl font-normal tracking-[0.15em] sm:tracking-[0.2em] uppercase font-heading text-stone-800">
-                Sartorial
+              <span className="text-2xl sm:text-3xl md:text-4xl font-normal tracking-[0.12em] uppercase font-heading text-stone-800">
+                PHONG CÁCH
               </span>
             </div>
             
             {/* Subtitle Ribbon */}
-            <div className="flex items-center justify-between w-full mt-1 sm:mt-2 text-[10px] sm:text-xs tracking-[0.35em] sm:tracking-[0.45em] uppercase font-bold text-stone-600 border-t border-stone-300 pt-1.5">
-              <span>COLLECTION</span>
+            <div className="mt-1.5 flex w-full items-center justify-between text-[10px] font-bold uppercase tracking-[0.35em] text-stone-600 sm:mt-2 sm:text-xs sm:tracking-[0.45em]">
+              <span>LOOKBOOK TỪ MB VEST</span>
               <span className="text-stone-900 font-extrabold">2026</span>
             </div>
           </div>
@@ -81,7 +82,7 @@ export const LookbookCarousel: React.FC = () => {
               <img
                 src={item.image}
                 alt={item.title}
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                className={`w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out ${item.objectPosition || "object-center"}`}
               />
 
               {/* Gradient Overlay */}
@@ -128,7 +129,7 @@ export const LookbookCarousel: React.FC = () => {
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full object-cover ${item.objectPosition || "object-center"}`}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 

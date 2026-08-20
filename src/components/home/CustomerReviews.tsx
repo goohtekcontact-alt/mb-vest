@@ -11,22 +11,25 @@ const REVIEWS = [
     comment: "Mr. Bình lấy số đo rất kỹ và tư vấn kiểu ve áo cực kỳ hợp dáng người mình. Ngày cưới mặc bộ vest ai cũng khen sang trọng và đứng phom.",
     rating: 5,
     verified: true,
+    avatar: "/avatar/avatar_1.png",
   },
   {
     name: "Trần Minh Đức",
     location: "Cầu Giấy, Hà Nội",
-    product: "Vest Doanh Nhân Wool Ý MB-01",
-    comment: "Đã may 2 bộ tại MB VEST cho công việc tiếp khách doanh nghiệp. Vải Wool Ý nhẹ, thoáng, đường may thủ công sắc sảo từng chi tiết.",
+    product: "Vest Linen–Wool Doanh Nhân",
+    comment: "Đã may 2 bộ Linen pha Wool tại MB VEST cho công việc tiếp khách. Vải vẫn thoáng nhẹ nhưng đứng phom và ít nhăn hơn Linen thuần; đường may rất sắc sảo.",
     rating: 5,
     verified: true,
+    avatar: "/avatar/avatar_3.png",
   },
   {
-    name: "Lê Quang Hải",
-    location: "Hoàn Kiếm, Hà Nội",
-    product: "Áo Sơ Mi Cotton Ai Cập & Quần Gurkha",
-    comment: "Phom quần Gurkha xếp ly lên dáng rất sartorial cổ điển. Dịch vụ chỉnh sửa phom dáng trọn đời khiến mình hoàn toàn yên tâm gắn bó lâu dài.",
+    name: "Phạm Phương Anh",
+    location: "Tây Hồ, Hà Nội",
+    product: "Bộ Suit Cưới 3 Mảnh Premium",
+    comment: "Đặt may suit cưới tặng chú rể ở MB VEST. Anh Bình hỗ trợ lấy số đo và tư vấn phom dáng rất tỉ mỉ. Ngày cưới ai cũng khen bộ vest đẹp và cực kỳ vừa vặn.",
     rating: 5,
     verified: true,
+    avatar: "/avatar/avatar_2.png",
   },
 ];
 
@@ -35,11 +38,11 @@ export const CustomerReviews: React.FC = () => {
     <section className="py-16 md:py-24 bg-stone-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-xl mx-auto mb-12 space-y-2">
+        <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
           <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-stone-500">
             TRẢI NGHIỆM KHÁCH HÀNG
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal uppercase tracking-[0.12em] text-stone-900 font-heading">
+          <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-normal uppercase tracking-[0.1em] text-stone-900 font-heading whitespace-nowrap">
             ĐÁNH GIÁ TỪ QUÝ KHÁCH HÀNG
           </h2>
           <div className="flex items-center justify-center gap-1 text-amber-500 pt-1">
@@ -68,19 +71,28 @@ export const CustomerReviews: React.FC = () => {
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
-                <div>
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-xs font-bold text-stone-900">{rev.name}</span>
-                    {rev.verified && (
-                      <span className="text-emerald-600 flex items-center" title="Khách hàng đã may đo">
-                        <IconCheck className="w-3.5 h-3.5" />
-                      </span>
-                    )}
+              <div className="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full overflow-hidden shrink-0 border border-stone-200 bg-stone-100">
+                    <img
+                      src={rev.avatar}
+                      alt={rev.name}
+                      className="w-full h-full object-cover object-top"
+                    />
                   </div>
-                  <span className="text-[11px] text-stone-400">{rev.location}</span>
+                  <div>
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xs font-bold text-stone-900">{rev.name}</span>
+                      {rev.verified && (
+                        <span className="text-emerald-600 flex items-center" title="Khách hàng đã may đo">
+                          <IconCheck className="w-3.5 h-3.5" />
+                        </span>
+                      )}
+                    </div>
+                    <span className="text-[11px] text-stone-400">{rev.location}</span>
+                  </div>
                 </div>
-                <span className="text-[10px] bg-stone-100 text-stone-700 font-semibold px-2 py-1 rounded max-w-[150px] truncate">
+                <span className="text-[10px] bg-stone-100 text-stone-700 font-semibold px-2 py-0.5 rounded max-w-[120px] truncate hidden sm:inline-block">
                   {rev.product}
                 </span>
               </div>

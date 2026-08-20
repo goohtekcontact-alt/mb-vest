@@ -14,6 +14,8 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
   iconLeft?: React.ReactNode;
   iconRight?: React.ReactNode;
   href?: string;
+  target?: string;
+  rel?: string;
 }
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
@@ -43,6 +45,8 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       iconLeft,
       iconRight,
       href,
+      target,
+      rel,
       className = "",
       disabled,
       ...props
@@ -74,7 +78,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
 
     if (href) {
       return (
-        <Link href={href} className={baseClasses}>
+        <Link href={href} target={target} rel={rel} className={baseClasses}>
           {content}
         </Link>
       );

@@ -2,105 +2,30 @@ import { NavItem, Product } from "../types";
 
 export const NAVIGATION_ITEMS: NavItem[] = [
   {
-    title: "VEST MAY ĐO",
-    href: "/collections/vest-may-do",
+    title: "TRANG CHỦ",
+    href: "/",
+  },
+  {
+    title: "SẢN PHẨM",
+    href: "/collections/tat-ca",
+  },
+  {
+    title: "DỊCH VỤ",
+    href: "/collections/dich-vu",
     badge: "Bespoke",
     children: [
       {
-        categoryTitle: "DÒNG SUIT & VEST NAM",
+        categoryTitle: "DỊCH VỤ CHÍNH",
         items: [
-          { title: "Vest Doanh Nhân Classic Navy & Royal Blue", href: "/collections/vest-doanh-nhan", badge: "Bán chạy" },
-          { title: "Suit 3 Mảnh Plum Burgundy Sartorial", href: "/collections/suit-3-manh", badge: "Mới" },
-          { title: "Suit 2 Hàng Khuy Double-Breasted", href: "/collections/suit-double-breasted" },
-          { title: "Vest Tuxedo Dự Tiệc & Sự Kiện", href: "/collections/vest-tuxedo", badge: "Luxury" },
-          { title: "Dịch Vụ Đo May Tận Nơi", href: "/pages/dich-vu-may-do-tan-noi", badge: "VIP" },
-        ],
-      },
-      {
-        categoryTitle: "CHẤT LIỆU VẢI CAO CẤP",
-        items: [
-          { title: "Vải Wool Ý 100% (Super 130s-150s)", href: "/collections/vai-wool-y" },
-          { title: "Vải Wool Anh Quốc Cao Cấp", href: "/collections/vai-wool-anh" },
-          { title: "Vải Linen & Cotton Mùa Hè", href: "/collections/vai-linen" },
-          { title: "Vải Cashmere Pha Wool Thu Đông", href: "/collections/vai-cashmere" },
+          { title: "Dịch Vụ May Đo Áo Lẻ (Jacket)", href: "/collections/dich-vu#ao-le", badge: "Hot" },
+          { title: "Dịch Vụ May Đo Bộ Suit 2 Mảnh", href: "/collections/dich-vu#suit-2-manh", badge: "Bán chạy" },
+          { title: "Dịch Vụ May Đo Bộ Suit 3 Mảnh", href: "/collections/dich-vu#suit-3-manh", badge: "Cao cấp" },
         ],
       },
     ],
   },
-  {
-    title: "SUIT CƯỚI",
-    href: "/collections/suit-cuoi",
-    children: [
-      {
-        categoryTitle: "BỘ SƯU TẬP VEST CƯỚI",
-        items: [
-          { title: "Vest Cưới Chú Rể Hoàng Gia Tuxedo", href: "/collections/vest-cuoi-tuxedo", badge: "Trending" },
-          { title: "Suit Cưới Tone Trắng / Be Sang Trọng", href: "/collections/suit-cuoi-trang" },
-          { title: "Vest Cưới Tone Xanh Navy & Đen Classic", href: "/collections/vest-cuoi-classic" },
-          { title: "Vest Đồng Phục Phù Rể / Bố Chú Rể", href: "/collections/vest-phu-re" },
-        ],
-      },
-      {
-        categoryTitle: "ƯU ĐÃI ĐẶT MAY CƯỚI",
-        items: [
-          { title: "Tặng Sơ Mi & Caravat Lụa Khi May Suit Cưới", href: "/pages/combo-cuoi", badge: "Quà tặng" },
-          { title: "Chỉnh Sửa Phom Dáng Miễn Phí Trọn Đời", href: "/pages/bao-hanh-tron-doi" },
-        ],
-      },
-    ],
-  },
-  {
-    title: "ÁO SƠ MI",
-    href: "/collections/ao-so-mi",
-    children: [
-      {
-        categoryTitle: "ÁO SƠ MI MAY ĐO",
-        items: [
-          { title: "Sơ Mi Trắng Cotton Ai Cập 100%", href: "/collections/so-mi-trang", badge: "Khuyên dùng" },
-          { title: "Sơ Mi Chống Nhăn Cao Cấp (Non-Iron)", href: "/collections/so-mi-non-iron" },
-          { title: "Sơ Mi Cổ Cắt Rộng Cutaway / Spread", href: "/collections/so-mi-cutaway" },
-          { title: "Sơ Mi Khuy Măng Sét French Cuff", href: "/collections/so-mi-french-cuff" },
-        ],
-      },
-    ],
-  },
-  {
-    title: "QUẦN ÂU",
-    href: "/collections/quan-au",
-    children: [
-      {
-        categoryTitle: "QUẦN ÂU NAM MAY ĐO",
-        items: [
-          { title: "Quần Âu Gurkha Cạp Cao Tinh Tế", href: "/collections/quan-gurkha", badge: "Hot" },
-          { title: "Quần Âu Slim Fit Wool Ý Co Giãn", href: "/collections/quan-au-slim-fit" },
-          { title: "Quần Âu 1 Ly / 2 Ly Cổ Điển", href: "/collections/quan-au-xep-ly" },
-          { title: "Quần Âu Kẻ Sọc Sartorial", href: "/collections/quan-au-ke-soc" },
-        ],
-      },
-    ],
-  },
-  {
-    title: "PHỤ KIỆN",
-    href: "/collections/phu-kien",
-    children: [
-      {
-        categoryTitle: "PHỤ KIỆN QUÝ ÔNG",
-        items: [
-          { title: "Cà Vạt Lụa Tơ Tằm Tự Nhiên", href: "/collections/ca-vat-lua" },
-          { title: "Nơ Đeo Cổ Tuxedo Dự Tiệc", href: "/collections/no-deo-co" },
-          { title: "Khăn Cài Túi Áo Vest (Pocket Square)", href: "/collections/pocket-square" },
-          { title: "Khuy Măng Sét Cao Cấp (Cufflinks)", href: "/collections/khuy-mang-set" },
-          { title: "Kẹp Cà Vạt & Ghim Cài Áo Vest", href: "/collections/kep-ca-vat" },
-        ],
-      },
-    ],
-  },
-  {
-    title: "-50% OUTLET",
-    href: "/collections/outlet-sale",
-    isSale: true,
-    badge: "Sale -50%",
-  },
+
+
   {
     title: "VỀ NHÀ MAY",
     href: "/pages/about-us",
@@ -108,67 +33,25 @@ export const NAVIGATION_ITEMS: NavItem[] = [
 ];
 
 export const MOCK_PRODUCTS: Product[] = [
-  {
-    id: "mb-01",
-    name: "Bộ Vest Doanh Nhân Royal Blue May Đo MB VEST",
-    category: "VEST MAY ĐO",
-    price: 4350000,
-    originalPrice: 5300000,
-    image: "/images/image_product_3.jpg",
-    hoverImage: "/images/image_product_4.jpg",
-    colors: ["#1d4ed8", "#1e3a8a", "#1c1c1c"],
-    tag: "ROYAL BLUE BESPOKE",
-    isNew: true,
-    rating: 5.0,
-    reviewCount: 184,
-  },
-  {
-    id: "mb-02",
-    name: "Bộ Suit 3 Mảnh Plum Burgundy Sartorial Luxury MB VEST",
-    category: "VEST MAY ĐO",
-    price: 4650000,
-    originalPrice: 5600000,
-    image: "/images/image_product_4.jpg",
-    hoverImage: "/images/image_product_3.jpg",
-    colors: ["#6b3a52", "#4a2838"],
-    tag: "SUIT 3 MẢNH VIP",
-    isNew: true,
-    rating: 5.0,
-    reviewCount: 142,
-  },
-  {
-    id: "mb-03",
-    name: "Bộ Suit Cưới Tuxedo Ve Lụa Sang Trọng MB VEST (Black & Navy)",
-    category: "SUIT CƯỚI",
-    price: 4500000,
-    originalPrice: 5500000,
-    image: "/images/image_product_1.jpg",
-    hoverImage: "/images/image_product_2.jpg",
-    colors: ["#0a0a0a", "#0f1e36"],
-    tag: "SUIT CƯỚI HOT",
-    rating: 5.0,
-    reviewCount: 245,
-  },
-  {
-    id: "mb-04",
-    name: "Bộ Vest Nâu Cổ Điển 6 Khuy Double-Breasted MB VEST",
-    category: "VEST MAY ĐO",
-    price: 4250000,
-    originalPrice: 5200000,
-    image: "/images/image_product_2.jpg",
-    hoverImage: "/images/image_product_1.jpg",
-    colors: ["#3e2723", "#1a202c"],
-    tag: "DOUBLE BREASTED",
-    rating: 5.0,
-    reviewCount: 96,
-  },
+  { id: "mb-01", name: "Bộ Suit 2 Mảnh", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/2_manh.png", hoverImage: "/images/pruducts/2_manh.png", colors: ["#1c1c1c"], tag: "BÁN CHẠY", isNew: true, rating: 5.0, reviewCount: 184 },
+  { id: "mb-02", name: "Áo Lẻ (Jacket)", category: "VEST MAY ĐO", price: 1800000, originalPrice: 2400000, image: "/images/pruducts/ao_le.jpg", hoverImage: "/images/pruducts/ao_le.jpg", colors: ["#4a4a4a"], tag: "ÁO LẺ", rating: 5.0, reviewCount: 96 },
+  { id: "mb-03", name: "Suit Đen", category: "SUIT CƯỚI", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/den.jpg", hoverImage: "/images/pruducts/den.jpg", colors: ["#0a0a0a"], tag: "SUIT CƯỚI", rating: 5.0, reviewCount: 245 },
+  { id: "mb-04", name: "Suit Kẻ Sọc Đen", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/ke_sec_den.png", hoverImage: "/images/pruducts/ke_sec_den.png", colors: ["#1a1a1a"], rating: 5.0, reviewCount: 110 },
+  { id: "mb-05", name: "Suit Kẻ Sọc Xám", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/ke_soc_xam.png", hoverImage: "/images/pruducts/ke_soc_xam.png", colors: ["#606060"], tag: "MỚI", rating: 4.8, reviewCount: 88 },
+  { id: "mb-06", name: "Suit Màu Be", category: "SUIT CƯỚI", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/mau_be.png", hoverImage: "/images/pruducts/mau_be.png", colors: ["#d2b48c"], tag: "SUIT CƯỚI", rating: 5.0, reviewCount: 154 },
+  { id: "mb-07", name: "Suit Nâu", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/nau.jpg", hoverImage: "/images/pruducts/nau.jpg", colors: ["#8b4513"], rating: 4.9, reviewCount: 130 },
+  { id: "mb-08", name: "Suit Xám Tiêu", category: "VEST MAY ĐO", price: 3300000, originalPrice: 4200000, image: "/images/pruducts/xam_tieu.png", hoverImage: "/images/pruducts/xam_tieu.png", colors: ["#505050"], tag: "3 MẢNH", rating: 5.0, reviewCount: 142 },
+  { id: "mb-09", name: "Suit Xám Tối", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/xam_toi.png", hoverImage: "/images/pruducts/xam_toi.png", colors: ["#303030"], rating: 4.8, reviewCount: 92 },
+  { id: "mb-10", name: "Suit Xanh Đen", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/xanh-den.png", hoverImage: "/images/pruducts/xanh-den.png", colors: ["#0a192f"], rating: 4.9, reviewCount: 175 },
+  { id: "mb-11", name: "Suit Xanh", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/xanh.jpg", hoverImage: "/images/pruducts/xanh.jpg", colors: ["#2563eb"], tag: "TRẺ TRUNG", rating: 4.7, reviewCount: 80 },
+  { id: "mb-12", name: "Suit Xanh Navy", category: "VEST MAY ĐO", price: 2500000, originalPrice: 3200000, image: "/images/pruducts/xanh_navy.jpg", hoverImage: "/images/pruducts/xanh_navy.jpg", colors: ["#1d4ed8"], tag: "BÁN CHẠY", isNew: true, rating: 5.0, reviewCount: 310 }
 ];
 
 export const ANNOUNCEMENT_MESSAGES = [
-  "NHÀ MAY MB VEST - MAY ĐO SUIT & VEST NAM CAO CẤP TẠI HÀ NỘI",
-  "HOTLINE / ZALO: 0904 989 326 (MR. BÌNH) - TƯ VẤN MAY ĐO TẬN TÂM",
-  "BẢO HÀNH & CHỈNH SỬA PHOM DÁNG MIỄN PHÍ TRỌN ĐỜI TRANG PHỤC",
-  "ĐẶT LỊCH MAY ĐO ONLINE - TẶNG NGAY SƠ MI & CÀ VẠT LỤA CAO CẤP",
+  "May đo Suit & Vest nam cao cấp tại Hà Nội",
+  "Tư vấn phom dáng và chọn vải cùng Mr. Bình",
+  "Bảo hành và chỉnh sửa phom dáng trọn đời",
+  "Đặt lịch may đo trực tiếp hoặc qua Zalo",
 ];
 
 export const STORE_LOCATIONS = [

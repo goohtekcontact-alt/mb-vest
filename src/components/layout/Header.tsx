@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { NAVIGATION_ITEMS } from "../../data/mockData";
 import { useCart } from "../../context/CartContext";
 import {
@@ -83,10 +84,19 @@ export const Header: React.FC = () => {
 
             {/* --- Center Column: MB VEST Logo (Prominent, unblocked) --- */}
             <div className="flex items-center justify-center flex-1 text-center">
-              <Link href="/" className="inline-block group py-1">
-                <span className="text-xl sm:text-2xl md:text-3xl font-normal tracking-[0.28em] uppercase text-stone-950 font-heading leading-none group-hover:opacity-90 transition-opacity">
-                  MB VEST
-                </span>
+              <Link
+                href="/"
+                aria-label="MB VEST - Trang chủ"
+                className="inline-flex items-center justify-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b08d57]/60 focus-visible:ring-offset-2"
+              >
+                <Image
+                  src="/logo.png"
+                  alt="Logo MB VEST"
+                  width={160}
+                  height={160}
+                  priority
+                  className="h-12 w-12 object-contain transition-transform duration-300 hover:scale-105 sm:h-14 sm:w-14 lg:h-[4.5rem] lg:w-[4.5rem]"
+                />
               </Link>
             </div>
 
@@ -97,20 +107,18 @@ export const Header: React.FC = () => {
                 href="https://zalo.me/0904989326"
                 target="_blank"
                 rel="noreferrer"
-                className="hidden xl:flex items-center gap-1.5 text-xs font-bold text-stone-900 bg-stone-100 hover:bg-stone-200 px-3 py-1.5 rounded-full transition-colors"
+                className="group hidden items-center gap-2 border-b border-stone-300 pb-1 text-stone-800 transition-colors hover:border-stone-900 hover:text-stone-950 xl:inline-flex whitespace-nowrap"
               >
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Đặt may Zalo: 0904 989 326</span>
+                <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-stone-500 transition-colors group-hover:text-stone-700">
+                  SĐT / ZALO
+                </span>
+                <span aria-hidden="true" className="h-3 w-px bg-stone-300 shrink-0" />
+                <span className="text-xs font-semibold tracking-[0.04em]">
+                  0904 989 326
+                </span>
               </a>
 
-              {/* Account (Desktop) */}
-              <Link
-                href="/account"
-                aria-label="My Account"
-                className="hidden sm:flex items-center justify-center text-stone-800 hover:text-black transition-colors p-2 rounded-full hover:bg-stone-100"
-              >
-                <IconUser className="w-5 h-5" />
-              </Link>
+
 
               {/* Wishlist */}
               <Link

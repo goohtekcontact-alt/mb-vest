@@ -5,8 +5,7 @@ import { ANNOUNCEMENT_MESSAGES } from "../../data/mockData";
 import {
   IconPhone,
   IconStore,
-  IconMegaphone,
-  IconGlobe,
+  IconChevronRight,
 } from "../icons/Icons";
 
 export const AnnouncementBar: React.FC = () => {
@@ -20,55 +19,51 @@ export const AnnouncementBar: React.FC = () => {
   }, []);
 
   return (
-    <div className="announcement-bar bg-stone-950 text-white text-xs tracking-wider uppercase py-2 px-4 relative overflow-hidden select-none border-b border-white/10">
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
-        
-        {/* Left contact info on desktop */}
-        <div className="hidden lg:flex items-center space-x-5 text-[11px] text-stone-300 font-medium">
+    <div className="announcement-bar select-none overflow-hidden border-b border-white/10 bg-stone-950 text-stone-200">
+      <div className="mx-auto flex h-9 max-w-7xl items-center px-4 sm:px-6 lg:grid lg:h-10 lg:grid-cols-[240px_minmax(0,1fr)_240px] lg:px-8">
+        {/* Direct contact */}
+        <div className="hidden items-center lg:flex">
           <a
             href="tel:0904989326"
-            className="flex items-center gap-1.5 hover:text-amber-300 transition-colors font-semibold"
+            className="group inline-flex items-center gap-2 whitespace-nowrap text-[11px] transition-colors hover:text-white"
+            aria-label="Gọi hotline MB VEST: 0904 989 326"
           >
-            <IconPhone className="w-3.5 h-3.5 text-amber-400" />
-            <span>HOTLINE: 0904 989 326 (MR. BÌNH)</span>
-          </a>
-          <span className="opacity-30">•</span>
-          <a
-            href="https://www.google.com/maps/place/Nhà+may+MB+VEST/@20.7240575,105.8827778,152m/data=!3m1!1e3!4m6!3m5!1s0x3135c91dd951f101:0x78221c9f5e6cb5be!8m2!3d20.7240734!4d105.8824261!16s%2Fg%2F11whfs0_cr"
-            target="_blank"
-            rel="noreferrer"
-            className="flex items-center gap-1.5 hover:text-amber-300 transition-colors"
-          >
-            <IconStore className="w-3.5 h-3.5 text-amber-400" />
-            <span>NHÀ MAY MB VEST (XEM BẢN ĐỒ)</span>
+            <IconPhone className="h-3.5 w-3.5 text-[#c5a880]" />
+            <span className="text-[9px] font-medium uppercase tracking-[0.16em] text-stone-500 transition-colors group-hover:text-stone-300">
+              Hotline
+            </span>
+            <span className="font-medium tracking-[0.06em]">0904 989 326</span>
+            <span className="text-stone-500">· Mr. Bình</span>
           </a>
         </div>
 
-        {/* Central rotating announcement message */}
-        <div className="flex-1 text-center transition-all duration-500 font-medium text-[11px] md:text-xs flex items-center justify-center gap-2">
-          <IconMegaphone className="w-3.5 h-3.5 text-amber-400 flex-shrink-0 animate-pulse hidden sm:inline" />
-          <span key={currentIndex} className="inline-block animate-fade-in text-stone-200">
+        {/* One concise rotating message */}
+        <div
+          className="flex min-w-0 flex-1 items-center justify-center gap-2 text-center lg:px-6"
+          aria-live="polite"
+        >
+          <span aria-hidden="true" className="hidden h-1 w-1 rotate-45 bg-[#c5a880] sm:block" />
+          <span
+            key={currentIndex}
+            className="animate-fade-in truncate text-[10px] font-medium uppercase tracking-[0.12em] text-stone-300 motion-reduce:animate-none sm:text-[11px] sm:tracking-[0.15em]"
+          >
             {ANNOUNCEMENT_MESSAGES[currentIndex]}
           </span>
         </div>
 
-        {/* Right currency & language selectors on desktop */}
-        <div className="hidden lg:flex items-center space-x-4 text-[11px] text-stone-300 font-medium">
+        {/* Store location */}
+        <div className="hidden items-center justify-end lg:flex">
           <a
-            href="https://zalo.me/0904989326"
+            href="https://www.google.com/maps/place/Nhà+may+MB+VEST/@20.7240575,105.8827778,152m/data=!3m1!1e3!4m6!3m5!1s0x3135c91dd951f101:0x78221c9f5e6cb5be!8m2!3d20.7240734!4d105.8824261!16s%2Fg%2F11whfs0_cr"
             target="_blank"
             rel="noreferrer"
-            className="text-amber-300 hover:text-white font-bold transition-colors"
+            className="group inline-flex items-center gap-2 whitespace-nowrap text-[10px] font-medium uppercase tracking-[0.14em] text-stone-400 transition-colors hover:text-white"
           >
-            ZALO: 0904 989 326
+            <IconStore className="h-3.5 w-3.5 text-[#c5a880]" />
+            <span>Địa chỉ nhà may</span>
+            <IconChevronRight className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none" />
           </a>
-          <span className="opacity-30">|</span>
-          <div className="flex items-center gap-1.5 cursor-pointer hover:text-white transition-colors">
-            <IconGlobe className="w-3.5 h-3.5 text-stone-400" />
-            <span>VIETNAMESE</span>
-          </div>
         </div>
-
       </div>
     </div>
   );

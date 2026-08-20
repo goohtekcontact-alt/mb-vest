@@ -39,9 +39,9 @@ export const metadata: Metadata = {
     "Nhà may MB VEST chuyên may đo Suit cưới, Vest nam doanh nhân, Áo sơ mi & Quần âu cao cấp thủ công. Tư vấn may đo tận tình: Mr. Bình (0904 989 326). Bảo hành & chỉnh sửa trọn đời.",
   keywords: "MB VEST, Nhà may MB VEST, may đo vest nam, suit cưới hà nội, may đo suit, áo sơ mi nam, quần âu nam",
   icons: {
-    icon: "/logo.jpg",
-    shortcut: "/logo.jpg",
-    apple: "/logo.jpg",
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
   },
 };
 

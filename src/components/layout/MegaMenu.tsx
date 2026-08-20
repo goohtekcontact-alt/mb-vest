@@ -25,7 +25,7 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ item, isOpen, onClose }) => 
           <div className="col-span-8 grid grid-cols-2 gap-8 border-r border-stone-100 pr-8">
             {item.children.map((section, idx) => (
               <div key={idx} className="space-y-4">
-                <h4 className="text-xs uppercase tracking-[0.2em] font-semibold text-stone-400 pb-2 border-b border-stone-100">
+                <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-stone-400">
                   {section.categoryTitle}
                 </h4>
                 <ul className="space-y-2.5">
@@ -56,12 +56,12 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ item, isOpen, onClose }) => 
 
           {/* Featured Visual Spotlight in Mega Menu */}
           <div className="col-span-4 pl-4 flex flex-col justify-between">
-            <div className="group relative overflow-hidden rounded bg-stone-100 aspect-[16/10] cursor-pointer">
+            <Link href={item.href} onClick={onClose} className="group relative overflow-hidden rounded bg-stone-100 aspect-[16/10] cursor-pointer block">
               <img
                 src={
-                  item.title.includes("VEST") || item.title.includes("SUIT")
-                    ? "/images/image_product.jpg"
-                    : "/images/image_product_1.jpg"
+                  item.title.includes("VEST") || item.title.includes("SUIT") || item.title.includes("DỊCH VỤ")
+                    ? "/images/pruducts/xanh_navy.jpg"
+                    : "/images/pruducts/ke_soc_xam.png"
                 }
                 alt={item.title}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -71,14 +71,14 @@ export const MegaMenu: React.FC<MegaMenuProps> = ({ item, isOpen, onClose }) => 
                   MB VEST BESPOKE
                 </span>
                 <h5 className="text-base font-bold tracking-wider uppercase mb-2">
-                  {item.title} MAY ĐO THỦ CÔNG
+                  {item.title} CAO CẤP
                 </h5>
                 <span className="text-xs uppercase tracking-widest underline underline-offset-4 font-semibold group-hover:text-amber-300 transition-colors flex items-center gap-1">
                   <span>Khám phá dịch vụ</span>
                   <IconChevronRight className="w-3.5 h-3.5" />
                 </span>
               </div>
-            </div>
+            </Link>
 
             <div className="mt-4 p-3 bg-stone-50 border border-stone-200/60 rounded flex items-center justify-between text-xs text-stone-700">
               <div className="flex items-center gap-2">

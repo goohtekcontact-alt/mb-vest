@@ -23,7 +23,7 @@ export const ProductShowcase: React.FC = () => {
             SẢN PHẨM MAY ĐO NỔI BẬT
           </h2>
           <p className="text-xs sm:text-sm text-stone-500">
-            Những thiết kế suit & vest được yêu thích nhất với chất liệu vải wool cao cấp và kỹ thuật may đo tinh xảo.
+            Suit & vest từ Linen nguyên chất và Linen pha tuyển chọn, dựng phom thủ công theo số đo riêng.
           </p>
         </div>
 
