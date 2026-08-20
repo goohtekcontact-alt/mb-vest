@@ -1,12 +1,10 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { ProductCard } from "@/components/ui/ProductCard";
 import { MOCK_PRODUCTS } from "@/data/mockData";
 import { IconChevronRight } from "@/components/icons/Icons";
 
-export default function CollectionPage({ params }: { params: { slug: string[] } }) {
+export default function CollectionPage() {
   // Hiển thị tất cả sản phẩm
   const products = MOCK_PRODUCTS;
 

@@ -10,7 +10,6 @@ import {
   IconPhone,
   IconMapPin,
   IconHeart,
-  IconUser,
   IconChat,
 } from "../icons/Icons";
 

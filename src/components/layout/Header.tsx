@@ -8,7 +8,6 @@ import { useCart } from "../../context/CartContext";
 import {
   IconSearch,
   IconCart,
-  IconUser,
   IconHeart,
   IconMenu,
   IconChevronDown,
