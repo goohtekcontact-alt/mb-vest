@@ -42,8 +42,10 @@ const LOOKBOOK_ITEMS = [
 
 export const LookbookCarousel: React.FC = () => {
   return (
-    <section className="lookbook-carousel-section py-12 md:py-16 bg-white overflow-hidden">
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+    <section 
+      className="lookbook-carousel-section relative py-12 md:py-16 overflow-hidden bg-transparent"
+    >
+      <div className="relative z-10 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         
         {/* ============================================================= */}
         {/* 1. STYLED BRANDING HEADER (MATCHING MONOGRAM MATE REFERENCE)   */}

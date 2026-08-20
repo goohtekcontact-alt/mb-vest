@@ -32,8 +32,13 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="site-footer border-t border-white/10 bg-[#0d0c0b] pb-24 text-white lg:pb-8">
-      {/* Brand Value Propositions Ribbon */}
+    <footer 
+      className="site-footer border-t border-white/10 bg-[#0d0c0b] pb-24 text-white lg:pb-8 bg-cover bg-center relative"
+      style={{ backgroundImage: "url('/bacground_section/backgrounde_footer.png')" }}
+    >
+      <div className="absolute inset-0 bg-black/60 pointer-events-none"></div>
+      <div className="relative z-10">
+        {/* Brand Value Propositions Ribbon */}
       <div className="border-b border-white/10">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-x-8 gap-y-6 px-4 py-8 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
           <div className="flex items-center gap-3.5 text-left">
@@ -320,6 +325,7 @@ export const Footer: React.FC = () => {
           <IconMapPin className="h-5 w-5 text-[#c5a880]" />
           <span className="text-[9px] font-medium uppercase tracking-[0.16em]">Chỉ đường</span>
         </a>
+      </div>
       </div>
     </footer>
   );

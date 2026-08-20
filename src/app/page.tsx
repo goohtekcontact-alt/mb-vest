@@ -11,13 +11,19 @@ export default function HomePage() {
       {/* 1. Hero Slideshow & Mobile Video Banner */}
       <HeroBanner />
 
-      {/* 2. Bespoke Sartorial Lookbook Carousel (Section 2 matching Monogram Mate design) */}
-      <LookbookCarousel />
+      {/* SHARED BACKGROUND SECTION */}
+      <div 
+        className="relative w-full bg-cover bg-center bg-no-repeat bg-fixed"
+        style={{ backgroundImage: "url('/bacground_section/section_1.png')" }}
+      >
+        {/* 2. Bespoke Sartorial Lookbook Carousel (Section 2 matching Monogram Mate design) */}
+        <LookbookCarousel />
 
-      {/* 3. Visual Category Collections Grid */}
-      <CategoryGrid />
+        {/* 3. Visual Category Collections Grid */}
+        <CategoryGrid />
+      </div>
 
-      {/* 4. Best Seller & Featured Products Showcase */}
+      {/* 4. Best Seller & Featured Products Showcase (Using Section 3 background) */}
       <ProductShowcase />
 
       {/* 5. Craftsmanship & Editorial Lookbook Section */}
